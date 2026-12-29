@@ -4,7 +4,7 @@ Save every photo in an X post with one click. The buttons sit under the post, so
 
 ![An X post’s action bar with Save 20, ZIP and Copy beside the usual controls](docs/actions.png)
 
-**[Download X Grabber for Chrome](https://github.com/wlkr-si/x-grabber/releases/latest/download/x-grabber.zip)** · [Release notes](https://github.com/wlkr-si/x-grabber/releases) · [MIT license](LICENSE)
+**[Download X Grabber for Chrome](https://github.com/wlkr-si/x-grabber/releases/latest/download/x-grabber.zip)** · [v0.0.2](https://github.com/wlkr-si/x-grabber/releases/tag/v0.0.2) · [MIT license](LICENSE)
 
 ## Install in desktop Chrome
 
@@ -34,6 +34,8 @@ The extension runs on `https://x.com` and retrieves original photos directly fro
 
 ## Make it better
 
-Found a post we miss or an app that pastes photos differently? [Open an issue](https://github.com/wlkr-si/x-grabber/issues/new/choose) or [send a pull request](CONTRIBUTING.md). You can try changes against a local 24-photo gallery without an X account.
+An easy first contribution is to [tell us what pastes into your favorite app](https://github.com/wlkr-si/x-grabber/issues/1). One paste and a short comment help other people know what to expect.
+
+Found a gallery we miss? [Report it](https://github.com/wlkr-si/x-grabber/issues/new/choose) or [send a pull request](CONTRIBUTING.md). You can try changes against a local 24-photo gallery without an X account.
 
 X Grabber is an independent [WLKR.SI](https://wlkr.si) project. Use it for photos you have permission to save and share.
