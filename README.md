@@ -4,7 +4,7 @@ Save every photo in an X post with one click. The buttons sit under the post, so
 
 ![An X post’s action bar with Save 20, ZIP and Copy beside the usual controls](docs/actions.png)
 
-**[Download X Grabber for Chrome](https://github.com/wlkr-si/x-grabber/releases/latest/download/x-grabber.zip)** · [v0.0.2](https://github.com/wlkr-si/x-grabber/releases/tag/v0.0.2) · [MIT license](LICENSE)
+**[Download X Grabber for Chrome](https://github.com/wlkr-si/x-grabber/releases/latest/download/x-grabber.zip)** · [v0.0.3](https://github.com/wlkr-si/x-grabber/releases/tag/v0.0.3) · [MIT license](LICENSE)
 
 ## Install in desktop Chrome
 
@@ -16,7 +16,7 @@ You can also load [the extension folder](extension) from a clone. No build or se
 
 ## Try it
 
-Open [this 20-photo gallery](https://x.com/astro_jaz/status/2124245807557665133) or a photo post in your feed.
+Open [this 20-photo gallery](https://x.com/astro_jaz/status/2124245807557665133) or any post with two or more photos in your feed. The buttons stay hidden on posts with a single photo.
 
 | Button | What happens |
 | --- | --- |

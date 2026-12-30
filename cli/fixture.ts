@@ -24,8 +24,8 @@ export const posts: FixturePost[] = [
   { id: "1004", handle: "single", photos: [1], legacy: true },
   { id: "1005", handle: "textonly", photos: [] },
   { id: "1006", handle: "quoting", photos: [1, 2], quote, sibling: true },
-  { id: "1007", handle: "transient", photos: [1], failure: "once" },
-  { id: "1008", handle: "persistent", photos: [1], failure: "always" },
+  { id: "1007", handle: "transient", photos: [1, 2], failure: "once" },
+  { id: "1008", handle: "persistent", photos: [1, 2], failure: "always" },
 ];
 
 export const photoKey = (post: FixturePost, number: number) => `fixture_${post.id}_${number}`;

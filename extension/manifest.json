@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "X Grabber",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Save or copy every photo in an X post in one click.",
   "homepage_url": "https://github.com/wlkr-si/x-grabber",
   "icons": {

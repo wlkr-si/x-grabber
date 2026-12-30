@@ -174,8 +174,7 @@
       const missing = save.missing ? ` ${save.missing} never loaded.` : ''
       show(element, 'partial', 'retry', 'Retry ', String(left), `Retry ${photos(left)} ${from}. Saved ${save.list.length - left} of ${save.list.length}.${missing}`)
     } else {
-      const hint = count > 1 ? '. Use ZIP if Chrome asks where to save each file.' : ''
-      show(element, 'ready', 'save', 'Save ', String(count), `Save ${photos(count)} ${from}${hint}`)
+      show(element, 'ready', 'save', 'Save ', String(count), `Save ${photos(count)} ${from}. Use ZIP if Chrome asks where to save each file.`)
     }
   }
 
@@ -294,7 +293,7 @@
 
   function render(article) {
     const post = readPost(article)
-    const row = post?.slots.length ? actionRow(article) : null
+    const row = post?.slots.length > 1 ? actionRow(article) : null
     let box = boxOf(article)
     if (box && (!row || box.dataset.xgrabberPost !== post.postId)) {
       box.remove()

@@ -29,6 +29,8 @@ Match the font of X’s action labels. Use tabular digits so progress counts sta
 
 ## Layout
 
+Show the controls only on posts with two or more photos of their own. Leave X’s action bar untouched on every other post.
+
 Keep Save, ZIP and Copy together, in that order. Measure the space between visible actions. When the row lacks room for the minimum gap, move the whole group to its own line below X’s controls and align it to the end.
 
 ## Components

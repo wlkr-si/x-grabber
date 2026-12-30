@@ -263,7 +263,7 @@ async function main(args: string[]) {
   if (command === "shot") return shot(theme, width, view, out);
   const post = posts.find(post => post.id === postId);
   if (!post) throw new CommandError("not_found", `Unknown fixture post ${postId}. Run bun xg describe --json for post IDs.`);
-  if (!post.photos.length) throw new CommandError("not_found", `Fixture post ${post.id} has no photos.`);
+  if (post.photos.length < 2) throw new CommandError("not_found", `Fixture post ${post.id} has fewer than two photos, so X Grabber stays hidden.`);
   if (command === "save") return save(post);
   if (command === "zip") return zip(post);
   return copy(post);
